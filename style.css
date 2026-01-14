@@ -1,0 +1,18 @@
+body {
+    display: flex;
+    flex-direction: column; /* จัดเรียงเนื้อหาจากบนลงล่าง */
+    align-items: center;    /* จัดให้อยู่กึ่งกลางในแนวนอน */
+    justify-content: center; /* จัดให้อยู่กึ่งกลางในแนวตั้ง (ถ้าต้องการ) */
+    min-height: 100vh;      /* ให้ความสูงเท่ากับหน้าจอพอดี */
+    margin: 0;              /* ลบขอบขาวรอบตัวเว็บ */
+    text-align: center;     /* จัดให้ตัวอักษรใน p และ li อยู่ตรงกลางด้วย */
+}
+
+ul {
+   list-style-position: initial;
+    padding: 0;
+    justify-content: stretch;
+}
+img{
+border-radius: 25%;
+}
